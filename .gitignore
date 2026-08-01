@@ -3,3 +3,15 @@ __pycache__/
 .DS_Store
 *.pyc
 analysis_results.json
+# Ignore massive data files
+*.jsonl
+*.csv
+data/
+
+# Ignore Python caches
+__pycache__/
+*.pyc
+.DS_Store
+trash/
+logs/
+feature_store/

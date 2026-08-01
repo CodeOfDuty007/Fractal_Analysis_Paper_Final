@@ -1,7 +1,11 @@
 numpy
-scipy
-scikit-learn
+pandas
 matplotlib
-torch
-transformers
+seaborn
+scikit-learn
+scipy
 datasets
+transformers
+torch
+pyarrow
+sentence-transformers
